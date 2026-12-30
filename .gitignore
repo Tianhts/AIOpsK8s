@@ -1,0 +1,18 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Chroma Vector Database Local Storage
+agent/chroma_db/
+
+# Environment Variables & Secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
